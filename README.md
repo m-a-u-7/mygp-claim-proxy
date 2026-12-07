@@ -1,1 +1,0 @@
-# mygp-claim-proxy
